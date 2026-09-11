@@ -1,0 +1,12 @@
+{
+  "name": "chenda-chinese-listening-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "import-audio": "node tools/import-audio.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node tools/serve.mjs",
+    "verify:http": "node tools/verify-http-audio.mjs"
+  }
+}

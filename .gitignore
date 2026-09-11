@@ -1,0 +1,11 @@
+node_modules/
+docs/
+evidence/
+.git/
+.git-meta/
+
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

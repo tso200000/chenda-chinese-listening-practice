@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b3158" />
+    <meta name="description" content="晨達中文聽力練習本機版" />
+    <title>中文聽力練習｜Chinese Listening Practice</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="brand-copy">
+          <span class="zh">中文聽力練習</span>
+          <span class="en">Chinese Listening Practice</span>
+        </div>
+        <div class="practice-only">
+          <span class="zh">練習用</span>
+          <span class="en">Practice Only</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <section id="set-selection" class="screen" aria-labelledby="selection-title">
+        <div class="screen-heading">
+          <h1 id="selection-title">
+            <span class="zh">請選擇練習集</span>
+            <span class="en">Select a Practice Set</span>
+          </h1>
+        </div>
+        <div id="set-options" class="set-options" aria-label="練習集選擇 Practice set selection"></div>
+        <p class="privacy-note">
+          <span class="zh">僅供學習練習，不計分、不記錄。</span>
+          <span class="en">For practice only. Nothing is recorded.</span>
+        </p>
+      </section>
+
+      <section id="player" class="screen" aria-labelledby="set-title" hidden>
+        <div class="player-heading">
+          <h1 id="set-title"></h1>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progress-bar"></span>
+          </div>
+          <p id="progress-text" class="progress-text"></p>
+        </div>
+
+        <div class="mode-control" role="group" aria-label="播放模式 Playback mode">
+          <button id="continuous-mode" class="mode-button" type="button">
+            <span class="zh">連續播放</span>
+            <span class="en">Continuous Play</span>
+          </button>
+          <button id="manual-mode" class="mode-button" type="button">
+            <span class="zh">手動播放</span>
+            <span class="en">Manual Play</span>
+          </button>
+          <button id="random-mode" class="mode-button" type="button">
+            <span class="zh">隨機播放</span>
+            <span class="en">Random Play</span>
+          </button>
+        </div>
+
+        <div class="primary-control">
+          <button id="play-button" class="play-button" type="button" aria-label="播放 Play">
+            <svg id="play-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8.25 5.2v13.6L19 12 8.25 5.2Z" />
+            </svg>
+            <svg id="pause-icon" viewBox="0 0 24 24" aria-hidden="true" hidden>
+              <path d="M7 5h4v14H7V5Zm6 0h4v14h-4V5Z" />
+            </svg>
+          </button>
+          <p id="play-label" class="control-label"></p>
+        </div>
+
+        <p id="mode-status" class="mode-status" aria-live="polite"></p>
+
+        <div class="transport-controls">
+          <button id="previous-button" class="transport-button" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6V5Zm3 7 10-7v14L9 12Z" /></svg>
+            <span class="zh">上一項</span>
+            <span class="en">Previous</span>
+          </button>
+          <button id="replay-button" class="transport-button" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.4 4.2l1.85.76A5 5 0 1 0 9 7.8V11H7V4h7v2h-3.25A7.1 7.1 0 0 1 12 5Z" /></svg>
+            <span class="zh">重播</span>
+            <span class="en">Replay</span>
+          </button>
+          <button id="next-button" class="transport-button" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 5h2v14h-2V5ZM5 5l10 7-10 7V5Z" /></svg>
+            <span class="zh">下一項</span>
+            <span class="en">Next</span>
+          </button>
+        </div>
+
+        <button id="end-button" class="end-button" type="button">
+          <span class="zh">結束學習</span>
+          <span class="en">End Learning</span>
+        </button>
+        <p id="audio-message" class="audio-message" role="status" aria-live="assertive"></p>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
