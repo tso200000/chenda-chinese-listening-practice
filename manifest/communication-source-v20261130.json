@@ -1,0 +1,1058 @@
+[
+  {
+    "number": 1,
+    "zh": "你好",
+    "pronunciation": "Nee-how",
+    "en": "Hello",
+    "filipino": "Kumusta",
+    "category": 1
+  },
+  {
+    "number": 2,
+    "zh": "謝謝",
+    "pronunciation": "Shyeh-shyeh",
+    "en": "Thank you",
+    "filipino": "Salamat",
+    "category": 1
+  },
+  {
+    "number": 3,
+    "zh": "等一下",
+    "pronunciation": "Dung ee-shyah",
+    "en": "Wait",
+    "filipino": "Sandali",
+    "category": 1
+  },
+  {
+    "number": 4,
+    "zh": "早安",
+    "pronunciation": "Dzao-ahn",
+    "en": "Good morning",
+    "filipino": "Magandang umaga",
+    "category": 1
+  },
+  {
+    "number": 5,
+    "zh": "午安",
+    "pronunciation": "Woo-ahn",
+    "en": "Good afternoon",
+    "filipino": "Magandang hapon",
+    "category": 1
+  },
+  {
+    "number": 6,
+    "zh": "晚安",
+    "pronunciation": "Wahn-ahn",
+    "en": "Good night",
+    "filipino": "Magandang gabi",
+    "category": 1
+  },
+  {
+    "number": 7,
+    "zh": "聽得懂嗎",
+    "pronunciation": "Teeng duh doong mah?",
+    "en": "Understand?",
+    "filipino": "Naiintindihan?",
+    "category": 1
+  },
+  {
+    "number": 8,
+    "zh": "不好意思",
+    "pronunciation": "Bu-how-e-sze",
+    "en": "Excuse me",
+    "filipino": "Pasensya na",
+    "category": 1
+  },
+  {
+    "number": 9,
+    "zh": "再說一次",
+    "pronunciation": "Dzai-shwo ee-tsuh",
+    "en": "Say again",
+    "filipino": "Ulitin",
+    "category": 1
+  },
+  {
+    "number": 10,
+    "zh": "你會做嗎",
+    "pronunciation": "Nee hway dzuo mah?",
+    "en": "Can You Do It",
+    "filipino": "Kaya mo ba",
+    "category": 1
+  },
+  {
+    "number": 11,
+    "zh": "需要幫忙嗎",
+    "pronunciation": "Shyu-yaow bahng-mahng mah?",
+    "en": "Need Help",
+    "filipino": "Kailangan ng tulong",
+    "category": 1
+  },
+  {
+    "number": 12,
+    "zh": "做得很好",
+    "pronunciation": "Dzuo duh hun-how",
+    "en": "Good Job",
+    "filipino": "Magaling",
+    "category": 1
+  },
+  {
+    "number": 13,
+    "zh": "不對",
+    "pronunciation": "Boo-dway",
+    "en": "Not Correct",
+    "filipino": "Mali",
+    "category": 1
+  },
+  {
+    "number": 14,
+    "zh": "再見",
+    "pronunciation": "Zai-jian",
+    "en": "Goodbye",
+    "filipino": "Paalam",
+    "category": 1
+  },
+  {
+    "number": 15,
+    "zh": "找主管",
+    "pronunciation": "Jaow joo-gwahn",
+    "en": "Call Supervisor",
+    "filipino": "Tawagin ang supervisor",
+    "category": 1
+  },
+  {
+    "number": 16,
+    "zh": "已完成",
+    "pronunciation": "Yee wahn-chung",
+    "en": "Finished",
+    "filipino": "Tapos na",
+    "category": 1
+  },
+  {
+    "number": 17,
+    "zh": "可以",
+    "pronunciation": "Kuh-yee",
+    "en": "OK",
+    "filipino": "Puwede",
+    "category": 1
+  },
+  {
+    "number": 18,
+    "zh": "要吃東西嗎",
+    "pronunciation": "Yaow chuh doong-shee mah?",
+    "en": "Do you want to eat?",
+    "filipino": "Gusto mo bang kumain?",
+    "category": 1
+  },
+  {
+    "number": 19,
+    "zh": "吃飯了嗎",
+    "pronunciation": "Chuh-fahn luh mah?",
+    "en": "Have you eaten?",
+    "filipino": "Kumain ka na ba?",
+    "category": 1
+  },
+  {
+    "number": 20,
+    "zh": "加油",
+    "pronunciation": "Jya yo",
+    "en": "Keep going!",
+    "filipino": "Kaya mo!",
+    "category": 1
+  },
+  {
+    "number": 21,
+    "zh": "不好",
+    "pronunciation": "bu hao",
+    "en": "Not good",
+    "filipino": "Hindi maganda",
+    "category": 1
+  },
+  {
+    "number": 22,
+    "zh": "11",
+    "pronunciation": "shi-yi",
+    "en": "Eleven",
+    "filipino": "Labing-isa",
+    "category": 2
+  },
+  {
+    "number": 23,
+    "zh": "12",
+    "pronunciation": "shi-er",
+    "en": "Twelve",
+    "filipino": "Labindalawa",
+    "category": 2
+  },
+  {
+    "number": 24,
+    "zh": "20",
+    "pronunciation": "er-shi",
+    "en": "Twenty",
+    "filipino": "Dalawampu",
+    "category": 2
+  },
+  {
+    "number": 25,
+    "zh": "55",
+    "pronunciation": "wu-shi-wu",
+    "en": "Fifty-five",
+    "filipino": "Limampu’t lima",
+    "category": 2
+  },
+  {
+    "number": 26,
+    "zh": "100",
+    "pronunciation": "yi-bai",
+    "en": "One hundred",
+    "filipino": "Isang daan",
+    "category": 2
+  },
+  {
+    "number": 27,
+    "zh": "101",
+    "pronunciation": "yi-bai-ling-yi",
+    "en": "One hundred one",
+    "filipino": "Isang daan at isa",
+    "category": 2
+  },
+  {
+    "number": 28,
+    "zh": "500",
+    "pronunciation": "wu-bai",
+    "en": "Five hundred",
+    "filipino": "Limang daan",
+    "category": 2
+  },
+  {
+    "number": 29,
+    "zh": "1001",
+    "pronunciation": "yi-qian-ling-yi",
+    "en": "One thousand one",
+    "filipino": "Isang libo at isa",
+    "category": 2
+  },
+  {
+    "number": 30,
+    "zh": "開始作業",
+    "pronunciation": "Kye-shuh dzuo-yeh",
+    "en": "Start Work",
+    "filipino": "Simulan ang trabaho",
+    "category": 3
+  },
+  {
+    "number": 31,
+    "zh": "停止作業",
+    "pronunciation": "Teeng-juh dzuo-yeh",
+    "en": "Stop Work",
+    "filipino": "Itigil ang trabaho",
+    "category": 3
+  },
+  {
+    "number": 32,
+    "zh": "暫停一下",
+    "pronunciation": "Jhan-teeng ee-shyah",
+    "en": "Pause",
+    "filipino": "Huminto muna",
+    "category": 3
+  },
+  {
+    "number": 33,
+    "zh": "繼續作業",
+    "pronunciation": "Jee-shyu dzuo-yeh",
+    "en": "Continue",
+    "filipino": "Ipagpatuloy",
+    "category": 3
+  },
+  {
+    "number": 34,
+    "zh": "再做一次",
+    "pronunciation": "Dzai dzuo ee-tsuh",
+    "en": "Do Again",
+    "filipino": "Ulitin",
+    "category": 3
+  },
+  {
+    "number": 35,
+    "zh": "做慢一點",
+    "pronunciation": "Dzuo mahn ee-dyen",
+    "en": "Slow Down",
+    "filipino": "Bagalan",
+    "category": 3
+  },
+  {
+    "number": 36,
+    "zh": "去找一下",
+    "pronunciation": "Chyoo jaow ee-shyah",
+    "en": "Go find it",
+    "filipino": "Hanapin mo",
+    "category": 3
+  },
+  {
+    "number": 37,
+    "zh": "做快一點",
+    "pronunciation": "Dzuo kwai ee-dyen",
+    "en": "Work Faster",
+    "filipino": "Bilisan",
+    "category": 3
+  },
+  {
+    "number": 38,
+    "zh": "先不要動",
+    "pronunciation": "Shyen boo-yaow doong",
+    "en": "Do Not Move",
+    "filipino": "Huwag galawin",
+    "category": 3
+  },
+  {
+    "number": 39,
+    "zh": "可以開始",
+    "pronunciation": "Kuh-yee kye-shuh",
+    "en": "You Can Start",
+    "filipino": "Maaari nang magsimula",
+    "category": 3
+  },
+  {
+    "number": 40,
+    "zh": "打開開關",
+    "pronunciation": "Dah-kye kye-gwahn",
+    "en": "Turn on the switch",
+    "filipino": "Buksan ang switch",
+    "category": 3
+  },
+  {
+    "number": 41,
+    "zh": "關掉開關",
+    "pronunciation": "Gwahn-dyaow kye-gwahn",
+    "en": "Turn off the switch",
+    "filipino": "Patayin ang switch",
+    "category": 3
+  },
+  {
+    "number": 42,
+    "zh": "去拿東西",
+    "pronunciation": "Chyoo nah doong-shee",
+    "en": "Go get something",
+    "filipino": "Kumuha ng gamit",
+    "category": 3
+  },
+  {
+    "number": 43,
+    "zh": "去那邊",
+    "pronunciation": "Chyoo nah-byen",
+    "en": "Go over there",
+    "filipino": "Pumunta ka doon",
+    "category": 3
+  },
+  {
+    "number": 44,
+    "zh": "來這邊",
+    "pronunciation": "Lye jay-byen",
+    "en": "Come here",
+    "filipino": "Halika rito",
+    "category": 3
+  },
+  {
+    "number": 45,
+    "zh": "去掃地",
+    "pronunciation": "Chyoo saow-dee",
+    "en": "Go sweep the floor",
+    "filipino": "Magwalis ka",
+    "category": 3
+  },
+  {
+    "number": 46,
+    "zh": "上面",
+    "pronunciation": "shang mian",
+    "en": "Top",
+    "filipino": "Itaas",
+    "category": 3
+  },
+  {
+    "number": 47,
+    "zh": "下面",
+    "pronunciation": "xia mian",
+    "en": "Bottom",
+    "filipino": "Ibaba",
+    "category": 3
+  },
+  {
+    "number": 48,
+    "zh": "左邊",
+    "pronunciation": "zuo bian",
+    "en": "Left",
+    "filipino": "Kaliwa",
+    "category": 3
+  },
+  {
+    "number": 49,
+    "zh": "右邊",
+    "pronunciation": "you bian",
+    "en": "Right",
+    "filipino": "Kanan",
+    "category": 3
+  },
+  {
+    "number": 50,
+    "zh": "中間",
+    "pronunciation": "zhong jian",
+    "en": "Middle",
+    "filipino": "Gitna",
+    "category": 3
+  },
+  {
+    "number": 51,
+    "zh": "檢查",
+    "pronunciation": "jyen-chah",
+    "en": "Check",
+    "filipino": "Suriin",
+    "category": 4
+  },
+  {
+    "number": 52,
+    "zh": "尺寸確認",
+    "pronunciation": "Chuh-tsun chweh-ren",
+    "en": "Check Size",
+    "filipino": "Suriin ang sukat",
+    "category": 4
+  },
+  {
+    "number": 53,
+    "zh": "尺寸不對",
+    "pronunciation": "Chuh-tsun boo-dway",
+    "en": "Wrong Size",
+    "filipino": "Mali ang sukat",
+    "category": 4
+  },
+  {
+    "number": 54,
+    "zh": "不良",
+    "pronunciation": "boo-lyahng",
+    "en": "Defect",
+    "filipino": "May sira",
+    "category": 4
+  },
+  {
+    "number": 55,
+    "zh": "重新製作",
+    "pronunciation": "Choong-sheen juh-zuo",
+    "en": "Make again",
+    "filipino": "Gawin muli",
+    "category": 4
+  },
+  {
+    "number": 56,
+    "zh": "重新檢查",
+    "pronunciation": "Choong-sheen jyen-chah",
+    "en": "Recheck",
+    "filipino": "Suriin muli",
+    "category": 4
+  },
+  {
+    "number": 57,
+    "zh": "換新的",
+    "pronunciation": "Hwan sheen-duh",
+    "en": "Replace",
+    "filipino": "Palitan",
+    "category": 4
+  },
+  {
+    "number": 58,
+    "zh": "表面不良",
+    "pronunciation": "Byaow-myen boo-lyahng",
+    "en": "Surface Defect",
+    "filipino": "May depekto sa ibabaw",
+    "category": 4
+  },
+  {
+    "number": 59,
+    "zh": "焊接不良",
+    "pronunciation": "Han-jyeh boo-lyahng",
+    "en": "Bad Welding",
+    "filipino": "Mali ang welding",
+    "category": 4
+  },
+  {
+    "number": 60,
+    "zh": "洗不乾淨",
+    "pronunciation": "Shee boo gahn-jeeng",
+    "en": "Not cleaned properly",
+    "filipino": "Hindi malinis nang maayos",
+    "category": 4
+  },
+  {
+    "number": 61,
+    "zh": "再量一次",
+    "pronunciation": "Dzai lyahng ee-tsuh",
+    "en": "Measure Again",
+    "filipino": "Sukatin muli",
+    "category": 4
+  },
+  {
+    "number": 62,
+    "zh": "厚度檢查",
+    "pronunciation": "Hoh-Doo Jyen-Chah",
+    "en": "Thickness Check",
+    "filipino": "Pagsusuri ng kapal",
+    "category": 4
+  },
+  {
+    "number": 63,
+    "zh": "針孔檢查",
+    "pronunciation": "Jen-Kong Jyen-Chah",
+    "en": "Pinhole Check",
+    "filipino": "Pagsusuri ng pinhole",
+    "category": 4
+  },
+  {
+    "number": 64,
+    "zh": "搬到這裡",
+    "pronunciation": "Bahn-daow juh-lee",
+    "en": "Move Here",
+    "filipino": "Ilipat dito",
+    "category": 5
+  },
+  {
+    "number": 65,
+    "zh": "搬到那裡",
+    "pronunciation": "Bahn-daow nah-lee",
+    "en": "Move There",
+    "filipino": "Ilipat doon",
+    "category": 5
+  },
+  {
+    "number": 66,
+    "zh": "小心搬運",
+    "pronunciation": "Shyaow-sheen bahn-ywn",
+    "en": "Handle Carefully",
+    "filipino": "Maingat na buhat",
+    "category": 5
+  },
+  {
+    "number": 67,
+    "zh": "一起抬",
+    "pronunciation": "Ee-chee tie",
+    "en": "Lift Together",
+    "filipino": "Sabay buhat",
+    "category": 5
+  },
+  {
+    "number": 68,
+    "zh": "不要碰",
+    "pronunciation": "Boo-yaow pung",
+    "en": "Not Touch",
+    "filipino": "Huwag hawakan",
+    "category": 5
+  },
+  {
+    "number": 69,
+    "zh": "排整齊",
+    "pronunciation": "Pie jhung-chee",
+    "en": "Arrange Properly",
+    "filipino": "Ayusin ng maayos",
+    "category": 5
+  },
+  {
+    "number": 70,
+    "zh": "放在這裡",
+    "pronunciation": "Fahng dzai juh-lee",
+    "en": "Put Here",
+    "filipino": "Ilagay dito",
+    "category": 5
+  },
+  {
+    "number": 71,
+    "zh": "送去那邊",
+    "pronunciation": "Soong-chyoo nah-byen",
+    "en": "Send There",
+    "filipino": "Dalhin doon",
+    "category": 5
+  },
+  {
+    "number": 72,
+    "zh": "焊接機",
+    "pronunciation": "Han-jyeh-jee",
+    "en": "Welding Machine",
+    "filipino": "Welding Machine",
+    "category": 6
+  },
+  {
+    "number": 73,
+    "zh": "滾邊機",
+    "pronunciation": "Gwun-byen-jee",
+    "en": "Beading Machine",
+    "filipino": "Beading Machine",
+    "category": 6
+  },
+  {
+    "number": 74,
+    "zh": "滾圓機",
+    "pronunciation": "Gwun-ywen-jee",
+    "en": "Plate Rolling Machine",
+    "filipino": "Rolling Machine",
+    "category": 6
+  },
+  {
+    "number": 75,
+    "zh": "雷射切割機",
+    "pronunciation": "Lay-shuh chyeh-guh-jee",
+    "en": "Laser Cutting Machine",
+    "filipino": "Laser Cutter",
+    "category": 6
+  },
+  {
+    "number": 76,
+    "zh": "機器手臂",
+    "pronunciation": "Jee-chee show-bee",
+    "en": "Robotic Arm",
+    "filipino": "Robotic Arm",
+    "category": 6
+  },
+  {
+    "number": 77,
+    "zh": "折床",
+    "pronunciation": "Juh-chwahng",
+    "en": "Press Brake",
+    "filipino": "Press Brake",
+    "category": 6
+  },
+  {
+    "number": 78,
+    "zh": "天車",
+    "pronunciation": "Tyen-chuh",
+    "en": "Overhead Crane",
+    "filipino": "Crane",
+    "category": 6
+  },
+  {
+    "number": 79,
+    "zh": "堆高機",
+    "pronunciation": "Dway-gaow-jee",
+    "en": "Forklift",
+    "filipino": "Forklift",
+    "category": 6
+  },
+  {
+    "number": 80,
+    "zh": "棧板",
+    "pronunciation": "Jhan-bahn",
+    "en": "Pallet",
+    "filipino": "Pallet",
+    "category": 6
+  },
+  {
+    "number": 81,
+    "zh": "油壓板車",
+    "pronunciation": "Yo-yah bahn-chuh",
+    "en": "Hand Pallet Jack",
+    "filipino": "Pallet Jack",
+    "category": 6
+  },
+  {
+    "number": 82,
+    "zh": "鑽床",
+    "pronunciation": "Dzwan-chwahng",
+    "en": "Drill Press",
+    "filipino": "Drill Press",
+    "category": 6
+  },
+  {
+    "number": 83,
+    "zh": "夾具",
+    "pronunciation": "Jyah-jyoo",
+    "en": "Fixture",
+    "filipino": "Pang-ipit",
+    "category": 6
+  },
+  {
+    "number": 84,
+    "zh": "掃把",
+    "pronunciation": "Saow-bah",
+    "en": "Broom",
+    "filipino": "Walis",
+    "category": 6
+  },
+  {
+    "number": 85,
+    "zh": "畚斗",
+    "pronunciation": "ben-dou",
+    "en": "Dustpan",
+    "filipino": "Pandakot ng dumi",
+    "category": 6
+  },
+  {
+    "number": 86,
+    "zh": "滅火器",
+    "pronunciation": "mie-huo-chi",
+    "en": "Fire extinguisher",
+    "filipino": "Pamatay-sunog",
+    "category": 6
+  },
+  {
+    "number": 87,
+    "zh": "消防栓",
+    "pronunciation": "xiao-fang-shuan",
+    "en": "Fire hydrant",
+    "filipino": "Hydrant ng sunog",
+    "category": 6
+  },
+  {
+    "number": 88,
+    "zh": "烤爐室",
+    "pronunciation": "Kaow-loo shir",
+    "en": "Oven Room",
+    "filipino": "Silid ng Oven",
+    "category": 7
+  },
+  {
+    "number": 89,
+    "zh": "噴砂室",
+    "pronunciation": "Pun-shah shir",
+    "en": "Sandblasting Room",
+    "filipino": "Sandblasting Room",
+    "category": 7
+  },
+  {
+    "number": 90,
+    "zh": "塗裝區",
+    "pronunciation": "Too-jwahng chyoo",
+    "en": "Painting/Coating Area",
+    "filipino": "Lugar ng Pintura",
+    "category": 7
+  },
+  {
+    "number": 91,
+    "zh": "法蘭區",
+    "pronunciation": "Fah-lahn chyoo",
+    "en": "Flange Area",
+    "filipino": "Lugar ng Flange",
+    "category": 7
+  },
+  {
+    "number": 92,
+    "zh": "焊接區",
+    "pronunciation": "Han-jyeh chyoo",
+    "en": "Welding Area",
+    "filipino": "Lugar ng Welding",
+    "category": 7
+  },
+  {
+    "number": 93,
+    "zh": "辦公室",
+    "pronunciation": "Bahn-goong-shir",
+    "en": "Office",
+    "filipino": "Opisina",
+    "category": 7
+  },
+  {
+    "number": 94,
+    "zh": "工作區",
+    "pronunciation": "Goong-dzuo chyoo",
+    "en": "Working Area",
+    "filipino": "Lugar ng Trabaho",
+    "category": 7
+  },
+  {
+    "number": 95,
+    "zh": "倉庫",
+    "pronunciation": "Tsahng-koo",
+    "en": "Warehouse / Store",
+    "filipino": "Bodega",
+    "category": 7
+  },
+  {
+    "number": 96,
+    "zh": "廁所",
+    "pronunciation": "Tsuh-swo",
+    "en": "Toilet / Restroom",
+    "filipino": "Banyo",
+    "category": 7
+  },
+  {
+    "number": 97,
+    "zh": "1樓",
+    "pronunciation": "Ee-lo",
+    "en": "1st Floor",
+    "filipino": "Unang palapag",
+    "category": 7
+  },
+  {
+    "number": 98,
+    "zh": "2樓",
+    "pronunciation": "Uhr-lo",
+    "en": "2nd Floor",
+    "filipino": "Ikalawang palapag",
+    "category": 7
+  },
+  {
+    "number": 99,
+    "zh": "3樓",
+    "pronunciation": "Sahn-lo",
+    "en": "3rd Floor",
+    "filipino": "Ikatlong palapag",
+    "category": 7
+  },
+  {
+    "number": 100,
+    "zh": "實驗室",
+    "pronunciation": "Shir-yen-shir",
+    "en": "Laboratory",
+    "filipino": "Laboratoryo",
+    "category": 7
+  },
+  {
+    "number": 101,
+    "zh": "停車場",
+    "pronunciation": "Teeng-chuh-chahng",
+    "en": "Parking Lot",
+    "filipino": "Paradahan",
+    "category": 7
+  },
+  {
+    "number": 102,
+    "zh": "抽菸區",
+    "pronunciation": "Cho-yen chyoo",
+    "en": "Smoking Area",
+    "filipino": "Lugar para sa paninigarilyo",
+    "category": 7
+  },
+  {
+    "number": 103,
+    "zh": "電梯",
+    "pronunciation": "Dian-ti",
+    "en": "Elevator",
+    "filipino": "Elebeytor",
+    "category": 7
+  },
+  {
+    "number": 104,
+    "zh": "小心",
+    "pronunciation": "Shyaow-sheen",
+    "en": "Be Careful",
+    "filipino": "Mag-ingat",
+    "category": 8
+  },
+  {
+    "number": 105,
+    "zh": "小心高溫",
+    "pronunciation": "Shyaow-sheen gaow-wen",
+    "en": "Beware of high temperature",
+    "filipino": "Mag-ingat sa mataas na temperatura",
+    "category": 8
+  },
+  {
+    "number": 106,
+    "zh": "小心夾傷",
+    "pronunciation": "Shyaow-sheen jyah-shahng",
+    "en": "Pinch Point",
+    "filipino": "Iwasan maipit",
+    "category": 8
+  },
+  {
+    "number": 107,
+    "zh": "戴安全帽",
+    "pronunciation": "Dai ahn-chwen maow",
+    "en": "Wear a safety helmet",
+    "filipino": "Magsuot ng helmet pangkaligtasan",
+    "category": 8
+  },
+  {
+    "number": 108,
+    "zh": "戴手套",
+    "pronunciation": "Dai show-taow",
+    "en": "Wear Gloves",
+    "filipino": "Magsuot ng guwantes",
+    "category": 8
+  },
+  {
+    "number": 109,
+    "zh": "不要靠近",
+    "pronunciation": "Boo-yaow kaow-jeen",
+    "en": "Do not approach",
+    "filipino": "Huwag lumapit",
+    "category": 8
+  },
+  {
+    "number": 110,
+    "zh": "注意來車",
+    "pronunciation": "zhu-yi-lai-che",
+    "en": "Watch for vehicles",
+    "filipino": "Mag-ingat sa sasakyan",
+    "category": 8
+  },
+  {
+    "number": 111,
+    "zh": "請保持通風",
+    "pronunciation": "qing-bao-chi-tong-feng",
+    "en": "Keep ventilation",
+    "filipino": "Panatilihin ang maayos na bentilasyon",
+    "category": 8
+  },
+  {
+    "number": 112,
+    "zh": "停止機器",
+    "pronunciation": "Teeng-juh jee-chee",
+    "en": "Stop Machine",
+    "filipino": "Itigil ang makina",
+    "category": 9
+  },
+  {
+    "number": 113,
+    "zh": "發生危險",
+    "pronunciation": "Fah-shung way-shyen",
+    "en": "Danger",
+    "filipino": "May panganib",
+    "category": 9
+  },
+  {
+    "number": 114,
+    "zh": "受傷",
+    "pronunciation": "Show-shahng",
+    "en": "Injured",
+    "filipino": "Nasugatan",
+    "category": 9
+  },
+  {
+    "number": 115,
+    "zh": "流血",
+    "pronunciation": "Lyo-shyeh",
+    "en": "Bleeding",
+    "filipino": "Nagdurugo",
+    "category": 9
+  },
+  {
+    "number": 116,
+    "zh": "快來幫忙",
+    "pronunciation": "kuai-lai-bang-mang",
+    "en": "Come help quickly",
+    "filipino": "Tulong agad",
+    "category": 9
+  },
+  {
+    "number": 117,
+    "zh": "有人昏倒",
+    "pronunciation": "you-ren-hun-dao",
+    "en": "Someone fainted",
+    "filipino": "May nahimatay",
+    "category": 9
+  },
+  {
+    "number": 118,
+    "zh": "失火了",
+    "pronunciation": "shi-huo-le",
+    "en": "Fire! / There's a fire",
+    "filipino": "Sunog!",
+    "category": 9
+  },
+  {
+    "number": 119,
+    "zh": "圓管",
+    "pronunciation": "Ywen-gwahn",
+    "en": "Round Pipe",
+    "filipino": "Bilog na tubo",
+    "category": 10
+  },
+  {
+    "number": 120,
+    "zh": "法蘭",
+    "pronunciation": "Fa-Lan",
+    "en": "Flange",
+    "filipino": "Flange",
+    "category": 10
+  },
+  {
+    "number": 121,
+    "zh": "不鏽鋼板",
+    "pronunciation": "Boo-shyo-gahng bahn",
+    "en": "Stainless Steel Plate",
+    "filipino": "Platong Stainless Steel",
+    "category": 10
+  },
+  {
+    "number": 122,
+    "zh": "鍍鋅鋼板",
+    "pronunciation": "Doo-sheen gahng-bahn",
+    "en": "Galvanized Steel Plate",
+    "filipino": "Gisadong Bakal",
+    "category": 10
+  },
+  {
+    "number": 123,
+    "zh": "閘門",
+    "pronunciation": "Jah-mun",
+    "en": "Gate",
+    "filipino": "Gatilyo / Pintuan",
+    "category": 10
+  },
+  {
+    "number": 124,
+    "zh": "風管",
+    "pronunciation": "Fung-gwahn",
+    "en": "Air Duct",
+    "filipino": "Tubo ng hangin",
+    "category": 10
+  },
+  {
+    "number": 125,
+    "zh": "風門",
+    "pronunciation": "Fung-mun",
+    "en": "Air Damper",
+    "filipino": "Balbula ng hangin",
+    "category": 10
+  },
+  {
+    "number": 126,
+    "zh": "文氏閥",
+    "pronunciation": "Wun-shuh fah",
+    "en": "Venturi Valve",
+    "filipino": "Venturi Valve",
+    "category": 10
+  },
+  {
+    "number": 127,
+    "zh": "彎管",
+    "pronunciation": "Wan-gwahn",
+    "en": "Bent Pipe",
+    "filipino": "Kurbado na tubo",
+    "category": 10
+  },
+  {
+    "number": 128,
+    "zh": "三通管",
+    "pronunciation": "Sahn-tong gwahn",
+    "en": "Tee (Pipe)",
+    "filipino": "Tatlong-daanan",
+    "category": 10
+  },
+  {
+    "number": 129,
+    "zh": "螺旋管",
+    "pronunciation": "Lwo-shwan gwahn",
+    "en": "Spiral Duct",
+    "filipino": "Espayral na tubo",
+    "category": 10
+  },
+  {
+    "number": 130,
+    "zh": "大小管",
+    "pronunciation": "da-xiao-guan",
+    "en": "Reducer",
+    "filipino": "Reducer",
+    "category": 10
+  },
+  {
+    "number": 131,
+    "zh": "防火風門",
+    "pronunciation": "fang-huo-feng-men",
+    "en": "Fire damper",
+    "filipino": "Damper laban sa sunog",
+    "category": 10
+  },
+  {
+    "number": 132,
+    "zh": "逆止風門",
+    "pronunciation": "ni-zhi-feng-men",
+    "en": "Backdraft damper",
+    "filipino": "Damper na pang-iwas balik hangin",
+    "category": 10
+  }
+]

@@ -37,8 +37,8 @@ function bilingual(zh, en) {
 
 function setMetadata(key) {
   return key === "SET_108"
-    ? { zh: "練習集 1｜108 項", en: "Practice Set 1｜108 Items" }
-    : { zh: "練習集 2｜75 項", en: "Practice Set 2｜75 Items" };
+    ? { zh: "簡單單字（舊練習集）｜132 項", en: "Simple Words (Previous Practice Set)｜132 Items" }
+    : { zh: "習慣對話（下階段）｜75 項", en: "Everyday Conversations (Next Stage)｜75 Items" };
 }
 
 function renderSetOptions() {

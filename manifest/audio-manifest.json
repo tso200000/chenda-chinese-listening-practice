@@ -5,649 +5,1321 @@
         "set": "SET_108",
         "number": 1,
         "itemNumber": "001",
-        "audio": "assets/audio/set108/001_Hello_你好.mp3"
+        "audio": "assets/audio/communication132/001.mp3",
+        "chinese": "你好",
+        "english": "Hello",
+        "filipino": "Kumusta",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 2,
         "itemNumber": "002",
-        "audio": "assets/audio/set108/002_Thank you_謝謝.mp3"
+        "audio": "assets/audio/communication132/002.mp3",
+        "chinese": "謝謝",
+        "english": "Thank you",
+        "filipino": "Salamat",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 3,
         "itemNumber": "003",
-        "audio": "assets/audio/set108/003_Wait_等一下.mp3"
+        "audio": "assets/audio/communication132/003.mp3",
+        "chinese": "等一下",
+        "english": "Wait",
+        "filipino": "Sandali",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 4,
         "itemNumber": "004",
-        "audio": "assets/audio/set108/004_Good morning_早安.mp3"
+        "audio": "assets/audio/communication132/004.mp3",
+        "chinese": "早安",
+        "english": "Good morning",
+        "filipino": "Magandang umaga",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 5,
         "itemNumber": "005",
-        "audio": "assets/audio/set108/005_Good afternoon_午安.mp3"
+        "audio": "assets/audio/communication132/005.mp3",
+        "chinese": "午安",
+        "english": "Good afternoon",
+        "filipino": "Magandang hapon",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 6,
         "itemNumber": "006",
-        "audio": "assets/audio/set108/006_Good night_晚安.mp3"
+        "audio": "assets/audio/communication132/006.mp3",
+        "chinese": "晚安",
+        "english": "Good night",
+        "filipino": "Magandang gabi",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 7,
         "itemNumber": "007",
-        "audio": "assets/audio/set108/007_Understand_聽得懂嗎.mp3"
+        "audio": "assets/audio/communication132/007.mp3",
+        "chinese": "聽得懂嗎",
+        "english": "Understand?",
+        "filipino": "Naiintindihan?",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 8,
         "itemNumber": "008",
-        "audio": "assets/audio/set108/008_Excuse me_不好意思.mp3"
+        "audio": "assets/audio/communication132/008.mp3",
+        "chinese": "不好意思",
+        "english": "Excuse me",
+        "filipino": "Pasensya na",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 9,
         "itemNumber": "009",
-        "audio": "assets/audio/set108/009_Say again_再說一次.mp3"
+        "audio": "assets/audio/communication132/009.mp3",
+        "chinese": "再說一次",
+        "english": "Say again",
+        "filipino": "Ulitin",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 10,
         "itemNumber": "010",
-        "audio": "assets/audio/set108/010_Can You Do It_你會做嗎.mp3"
+        "audio": "assets/audio/communication132/010.mp3",
+        "chinese": "你會做嗎",
+        "english": "Can You Do It",
+        "filipino": "Kaya mo ba",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 11,
         "itemNumber": "011",
-        "audio": "assets/audio/set108/011_Need Help_需要幫忙嗎.mp3"
+        "audio": "assets/audio/communication132/011.mp3",
+        "chinese": "需要幫忙嗎",
+        "english": "Need Help",
+        "filipino": "Kailangan ng tulong",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 12,
         "itemNumber": "012",
-        "audio": "assets/audio/set108/012_Good Job_做得很好.mp3"
+        "audio": "assets/audio/communication132/012.mp3",
+        "chinese": "做得很好",
+        "english": "Good Job",
+        "filipino": "Magaling",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 13,
         "itemNumber": "013",
-        "audio": "assets/audio/set108/013_Not Correct_不對.mp3"
+        "audio": "assets/audio/communication132/013.mp3",
+        "chinese": "不對",
+        "english": "Not Correct",
+        "filipino": "Mali",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 14,
         "itemNumber": "014",
-        "audio": "assets/audio/set108/014_Goodbye_再見.mp3"
+        "audio": "assets/audio/communication132/014.mp3",
+        "chinese": "再見",
+        "english": "Goodbye",
+        "filipino": "Paalam",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 15,
         "itemNumber": "015",
-        "audio": "assets/audio/set108/015_Call Supervisor_找主管.mp3"
+        "audio": "assets/audio/communication132/015.mp3",
+        "chinese": "找主管",
+        "english": "Call Supervisor",
+        "filipino": "Tawagin ang supervisor",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 16,
         "itemNumber": "016",
-        "audio": "assets/audio/set108/016_Finished_已完成.mp3"
+        "audio": "assets/audio/communication132/016.mp3",
+        "chinese": "已完成",
+        "english": "Finished",
+        "filipino": "Tapos na",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 17,
         "itemNumber": "017",
-        "audio": "assets/audio/set108/017_OK_可以.mp3"
+        "audio": "assets/audio/communication132/017.mp3",
+        "chinese": "可以",
+        "english": "OK",
+        "filipino": "Puwede",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 18,
         "itemNumber": "018",
-        "audio": "assets/audio/set108/018_Do you want to eat_要吃東西嗎.mp3"
+        "audio": "assets/audio/communication132/018.mp3",
+        "chinese": "要吃東西嗎",
+        "english": "Do you want to eat?",
+        "filipino": "Gusto mo bang kumain?",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 19,
         "itemNumber": "019",
-        "audio": "assets/audio/set108/019_Have you eaten_吃飯了嗎.mp3"
+        "audio": "assets/audio/communication132/019.mp3",
+        "chinese": "吃飯了嗎",
+        "english": "Have you eaten?",
+        "filipino": "Kumain ka na ba?",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 20,
         "itemNumber": "020",
-        "audio": "assets/audio/set108/020_Start Work_開始作業.mp3"
+        "audio": "assets/audio/communication132/020.mp3",
+        "chinese": "加油",
+        "english": "Keep going!",
+        "filipino": "Kaya mo!",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 21,
         "itemNumber": "021",
-        "audio": "assets/audio/set108/021_Stop Work_停止作業.mp3"
+        "audio": "assets/audio/communication132/021.mp3",
+        "chinese": "不好",
+        "english": "Not good",
+        "filipino": "Hindi maganda",
+        "category": 1
       },
       {
         "set": "SET_108",
         "number": 22,
         "itemNumber": "022",
-        "audio": "assets/audio/set108/022_Pause_暫停一下.mp3"
+        "audio": "assets/audio/communication132/022.mp3",
+        "chinese": "11",
+        "english": "Eleven",
+        "filipino": "Labing-isa",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 23,
         "itemNumber": "023",
-        "audio": "assets/audio/set108/023_Continue_繼續作業.mp3"
+        "audio": "assets/audio/communication132/023.mp3",
+        "chinese": "12",
+        "english": "Twelve",
+        "filipino": "Labindalawa",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 24,
         "itemNumber": "024",
-        "audio": "assets/audio/set108/024_Wait_等一下.mp3"
+        "audio": "assets/audio/communication132/024.mp3",
+        "chinese": "20",
+        "english": "Twenty",
+        "filipino": "Dalawampu",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 25,
         "itemNumber": "025",
-        "audio": "assets/audio/set108/025_Do Again_再做一次.mp3"
+        "audio": "assets/audio/communication132/025.mp3",
+        "chinese": "55",
+        "english": "Fifty-five",
+        "filipino": "Limampu’t lima",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 26,
         "itemNumber": "026",
-        "audio": "assets/audio/set108/026_Slow Down_做慢一點.mp3"
+        "audio": "assets/audio/communication132/026.mp3",
+        "chinese": "100",
+        "english": "One hundred",
+        "filipino": "Isang daan",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 27,
         "itemNumber": "027",
-        "audio": "assets/audio/set108/027_Go find it_去找一下.mp3"
+        "audio": "assets/audio/communication132/027.mp3",
+        "chinese": "101",
+        "english": "One hundred one",
+        "filipino": "Isang daan at isa",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 28,
         "itemNumber": "028",
-        "audio": "assets/audio/set108/028_Work Faster_做快一點.mp3"
+        "audio": "assets/audio/communication132/028.mp3",
+        "chinese": "500",
+        "english": "Five hundred",
+        "filipino": "Limang daan",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 29,
         "itemNumber": "029",
-        "audio": "assets/audio/set108/029_Do Not Move_先不要動.mp3"
+        "audio": "assets/audio/communication132/029.mp3",
+        "chinese": "1001",
+        "english": "One thousand one",
+        "filipino": "Isang libo at isa",
+        "category": 2
       },
       {
         "set": "SET_108",
         "number": 30,
         "itemNumber": "030",
-        "audio": "assets/audio/set108/030_You Can Start_可以開始.mp3"
+        "audio": "assets/audio/communication132/030.mp3",
+        "chinese": "開始作業",
+        "english": "Start Work",
+        "filipino": "Simulan ang trabaho",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 31,
         "itemNumber": "031",
-        "audio": "assets/audio/set108/031_Turn on the switch_打開開關.mp3"
+        "audio": "assets/audio/communication132/031.mp3",
+        "chinese": "停止作業",
+        "english": "Stop Work",
+        "filipino": "Itigil ang trabaho",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 32,
         "itemNumber": "032",
-        "audio": "assets/audio/set108/032_Turn off the switch_關掉開關.mp3"
+        "audio": "assets/audio/communication132/032.mp3",
+        "chinese": "暫停一下",
+        "english": "Pause",
+        "filipino": "Huminto muna",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 33,
         "itemNumber": "033",
-        "audio": "assets/audio/set108/033_Go get something_去拿東西.mp3"
+        "audio": "assets/audio/communication132/033.mp3",
+        "chinese": "繼續作業",
+        "english": "Continue",
+        "filipino": "Ipagpatuloy",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 34,
         "itemNumber": "034",
-        "audio": "assets/audio/set108/034_Go over there_去那邊.mp3"
+        "audio": "assets/audio/communication132/034.mp3",
+        "chinese": "再做一次",
+        "english": "Do Again",
+        "filipino": "Ulitin",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 35,
         "itemNumber": "035",
-        "audio": "assets/audio/set108/035_Come here_來這裡.mp3"
+        "audio": "assets/audio/communication132/035.mp3",
+        "chinese": "做慢一點",
+        "english": "Slow Down",
+        "filipino": "Bagalan",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 36,
         "itemNumber": "036",
-        "audio": "assets/audio/set108/036_Go sweep the floor_去掃地.mp3"
+        "audio": "assets/audio/communication132/036.mp3",
+        "chinese": "去找一下",
+        "english": "Go find it",
+        "filipino": "Hanapin mo",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 37,
         "itemNumber": "037",
-        "audio": "assets/audio/set108/037_Check_檢查.mp3"
+        "audio": "assets/audio/communication132/037.mp3",
+        "chinese": "做快一點",
+        "english": "Work Faster",
+        "filipino": "Bilisan",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 38,
         "itemNumber": "038",
-        "audio": "assets/audio/set108/038_Check Size_尺寸確認.mp3"
+        "audio": "assets/audio/communication132/038.mp3",
+        "chinese": "先不要動",
+        "english": "Do Not Move",
+        "filipino": "Huwag galawin",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 39,
         "itemNumber": "039",
-        "audio": "assets/audio/set108/039_Wrong Size_尺寸不對.mp3"
+        "audio": "assets/audio/communication132/039.mp3",
+        "chinese": "可以開始",
+        "english": "You Can Start",
+        "filipino": "Maaari nang magsimula",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 40,
         "itemNumber": "040",
-        "audio": "assets/audio/set108/040_Defect_不良.mp3"
+        "audio": "assets/audio/communication132/040.mp3",
+        "chinese": "打開開關",
+        "english": "Turn on the switch",
+        "filipino": "Buksan ang switch",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 41,
         "itemNumber": "041",
-        "audio": "assets/audio/set108/041_Rework_重新製作.mp3"
+        "audio": "assets/audio/communication132/041.mp3",
+        "chinese": "關掉開關",
+        "english": "Turn off the switch",
+        "filipino": "Patayin ang switch",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 42,
         "itemNumber": "042",
-        "audio": "assets/audio/set108/042_Recheck_重新檢查.mp3"
+        "audio": "assets/audio/communication132/042.mp3",
+        "chinese": "去拿東西",
+        "english": "Go get something",
+        "filipino": "Kumuha ng gamit",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 43,
         "itemNumber": "043",
-        "audio": "assets/audio/set108/043_Replace_換新的.mp3"
+        "audio": "assets/audio/communication132/043.mp3",
+        "chinese": "去那邊",
+        "english": "Go over there",
+        "filipino": "Pumunta ka doon",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 44,
         "itemNumber": "044",
-        "audio": "assets/audio/set108/044_Surface Defect_表面不良.mp3"
+        "audio": "assets/audio/communication132/044.mp3",
+        "chinese": "來這邊",
+        "english": "Come here",
+        "filipino": "Halika rito",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 45,
         "itemNumber": "045",
-        "audio": "assets/audio/set108/045_Bad Welding_焊接不良.mp3"
+        "audio": "assets/audio/communication132/045.mp3",
+        "chinese": "去掃地",
+        "english": "Go sweep the floor",
+        "filipino": "Magwalis ka",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 46,
         "itemNumber": "046",
-        "audio": "assets/audio/set108/046_Not cleaned properly_洗不乾淨.mp3"
+        "audio": "assets/audio/communication132/046.mp3",
+        "chinese": "上面",
+        "english": "Top",
+        "filipino": "Itaas",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 47,
         "itemNumber": "047",
-        "audio": "assets/audio/set108/047_Measure Again_再量一次.mp3"
+        "audio": "assets/audio/communication132/047.mp3",
+        "chinese": "下面",
+        "english": "Bottom",
+        "filipino": "Ibaba",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 48,
         "itemNumber": "048",
-        "audio": "assets/audio/set108/048_Thickness Check_厚度檢查.mp3"
+        "audio": "assets/audio/communication132/048.mp3",
+        "chinese": "左邊",
+        "english": "Left",
+        "filipino": "Kaliwa",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 49,
         "itemNumber": "049",
-        "audio": "assets/audio/set108/049_Pinhole Check_針孔檢查.mp3"
+        "audio": "assets/audio/communication132/049.mp3",
+        "chinese": "右邊",
+        "english": "Right",
+        "filipino": "Kanan",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 50,
         "itemNumber": "050",
-        "audio": "assets/audio/set108/050_Move Here_搬到這裡.mp3"
+        "audio": "assets/audio/communication132/050.mp3",
+        "chinese": "中間",
+        "english": "Middle",
+        "filipino": "Gitna",
+        "category": 3
       },
       {
         "set": "SET_108",
         "number": 51,
         "itemNumber": "051",
-        "audio": "assets/audio/set108/051_Move There_搬到那裡.mp3"
+        "audio": "assets/audio/communication132/051.mp3",
+        "chinese": "檢查",
+        "english": "Check",
+        "filipino": "Suriin",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 52,
         "itemNumber": "052",
-        "audio": "assets/audio/set108/052_Handle Carefully_小心搬運.mp3"
+        "audio": "assets/audio/communication132/052.mp3",
+        "chinese": "尺寸確認",
+        "english": "Check Size",
+        "filipino": "Suriin ang sukat",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 53,
         "itemNumber": "053",
-        "audio": "assets/audio/set108/053_Lift Together_一起抬.mp3"
+        "audio": "assets/audio/communication132/053.mp3",
+        "chinese": "尺寸不對",
+        "english": "Wrong Size",
+        "filipino": "Mali ang sukat",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 54,
         "itemNumber": "054",
-        "audio": "assets/audio/set108/054_Not Touch_不要碰.mp3"
+        "audio": "assets/audio/communication132/054.mp3",
+        "chinese": "不良",
+        "english": "Defect",
+        "filipino": "May sira",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 55,
         "itemNumber": "055",
-        "audio": "assets/audio/set108/055_Arrange Properly_排整齊.mp3"
+        "audio": "assets/audio/communication132/055.mp3",
+        "chinese": "重新製作",
+        "english": "Make again",
+        "filipino": "Gawin muli",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 56,
         "itemNumber": "056",
-        "audio": "assets/audio/set108/056_Put Here_放在這裡.mp3"
+        "audio": "assets/audio/communication132/056.mp3",
+        "chinese": "重新檢查",
+        "english": "Recheck",
+        "filipino": "Suriin muli",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 57,
         "itemNumber": "057",
-        "audio": "assets/audio/set108/057_Send There_送去那邊.mp3"
+        "audio": "assets/audio/communication132/057.mp3",
+        "chinese": "換新的",
+        "english": "Replace",
+        "filipino": "Palitan",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 58,
         "itemNumber": "058",
-        "audio": "assets/audio/set108/058_Welding Machine_焊接機.mp3"
+        "audio": "assets/audio/communication132/058.mp3",
+        "chinese": "表面不良",
+        "english": "Surface Defect",
+        "filipino": "May depekto sa ibabaw",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 59,
         "itemNumber": "059",
-        "audio": "assets/audio/set108/059_Beading Machine_滾邊機.mp3"
+        "audio": "assets/audio/communication132/059.mp3",
+        "chinese": "焊接不良",
+        "english": "Bad Welding",
+        "filipino": "Mali ang welding",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 60,
         "itemNumber": "060",
-        "audio": "assets/audio/set108/060_Plate Rolling Machine_滾圓機.mp3"
+        "audio": "assets/audio/communication132/060.mp3",
+        "chinese": "洗不乾淨",
+        "english": "Not cleaned properly",
+        "filipino": "Hindi malinis nang maayos",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 61,
         "itemNumber": "061",
-        "audio": "assets/audio/set108/061_Laser Cutting Machine_雷射切割機.mp3"
+        "audio": "assets/audio/communication132/061.mp3",
+        "chinese": "再量一次",
+        "english": "Measure Again",
+        "filipino": "Sukatin muli",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 62,
         "itemNumber": "062",
-        "audio": "assets/audio/set108/062_Robotic Arm_機械手臂.mp3"
+        "audio": "assets/audio/communication132/062.mp3",
+        "chinese": "厚度檢查",
+        "english": "Thickness Check",
+        "filipino": "Pagsusuri ng kapal",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 63,
         "itemNumber": "063",
-        "audio": "assets/audio/set108/063_Press Brake_折床.mp3"
+        "audio": "assets/audio/communication132/063.mp3",
+        "chinese": "針孔檢查",
+        "english": "Pinhole Check",
+        "filipino": "Pagsusuri ng pinhole",
+        "category": 4
       },
       {
         "set": "SET_108",
         "number": 64,
         "itemNumber": "064",
-        "audio": "assets/audio/set108/064_Overhead Crane_天車.mp3"
+        "audio": "assets/audio/communication132/064.mp3",
+        "chinese": "搬到這裡",
+        "english": "Move Here",
+        "filipino": "Ilipat dito",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 65,
         "itemNumber": "065",
-        "audio": "assets/audio/set108/065_Forklift_堆高機.mp3"
+        "audio": "assets/audio/communication132/065.mp3",
+        "chinese": "搬到那裡",
+        "english": "Move There",
+        "filipino": "Ilipat doon",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 66,
         "itemNumber": "066",
-        "audio": "assets/audio/set108/066_Pallet_棧板.mp3"
+        "audio": "assets/audio/communication132/066.mp3",
+        "chinese": "小心搬運",
+        "english": "Handle Carefully",
+        "filipino": "Maingat na buhat",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 67,
         "itemNumber": "067",
-        "audio": "assets/audio/set108/067_Hand Pallet Jack_油壓板車.mp3"
+        "audio": "assets/audio/communication132/067.mp3",
+        "chinese": "一起抬",
+        "english": "Lift Together",
+        "filipino": "Sabay buhat",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 68,
         "itemNumber": "068",
-        "audio": "assets/audio/set108/068_Drill Press_鑽床.mp3"
+        "audio": "assets/audio/communication132/068.mp3",
+        "chinese": "不要碰",
+        "english": "Not Touch",
+        "filipino": "Huwag hawakan",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 69,
         "itemNumber": "069",
-        "audio": "assets/audio/set108/069_Pang-ipit_夾具.mp3"
+        "audio": "assets/audio/communication132/069.mp3",
+        "chinese": "排整齊",
+        "english": "Arrange Properly",
+        "filipino": "Ayusin ng maayos",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 70,
         "itemNumber": "070",
-        "audio": "assets/audio/set108/070_Broom_掃把.mp3"
+        "audio": "assets/audio/communication132/070.mp3",
+        "chinese": "放在這裡",
+        "english": "Put Here",
+        "filipino": "Ilagay dito",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 71,
         "itemNumber": "071",
-        "audio": "assets/audio/set108/071_Oven Room_烤爐室.mp3"
+        "audio": "assets/audio/communication132/071.mp3",
+        "chinese": "送去那邊",
+        "english": "Send There",
+        "filipino": "Dalhin doon",
+        "category": 5
       },
       {
         "set": "SET_108",
         "number": 72,
         "itemNumber": "072",
-        "audio": "assets/audio/set108/072_Sandblasting Room_噴砂室.mp3"
+        "audio": "assets/audio/communication132/072.mp3",
+        "chinese": "焊接機",
+        "english": "Welding Machine",
+        "filipino": "Welding Machine",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 73,
         "itemNumber": "073",
-        "audio": "assets/audio/set108/073_Painting-Coating Area_塗裝區.mp3"
+        "audio": "assets/audio/communication132/073.mp3",
+        "chinese": "滾邊機",
+        "english": "Beading Machine",
+        "filipino": "Beading Machine",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 74,
         "itemNumber": "074",
-        "audio": "assets/audio/set108/074_Flange Area_法蘭區.mp3"
+        "audio": "assets/audio/communication132/074.mp3",
+        "chinese": "滾圓機",
+        "english": "Plate Rolling Machine",
+        "filipino": "Rolling Machine",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 75,
         "itemNumber": "075",
-        "audio": "assets/audio/set108/075_Welding Area_焊接區.mp3"
+        "audio": "assets/audio/communication132/075.mp3",
+        "chinese": "雷射切割機",
+        "english": "Laser Cutting Machine",
+        "filipino": "Laser Cutter",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 76,
         "itemNumber": "076",
-        "audio": "assets/audio/set108/076_Office_辦公室.mp3"
+        "audio": "assets/audio/communication132/076.mp3",
+        "chinese": "機器手臂",
+        "english": "Robotic Arm",
+        "filipino": "Robotic Arm",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 77,
         "itemNumber": "077",
-        "audio": "assets/audio/set108/077_Working Area_工作區.mp3"
+        "audio": "assets/audio/communication132/077.mp3",
+        "chinese": "折床",
+        "english": "Press Brake",
+        "filipino": "Press Brake",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 78,
         "itemNumber": "078",
-        "audio": "assets/audio/set108/078_Warehouse _倉庫.mp3"
+        "audio": "assets/audio/communication132/078.mp3",
+        "chinese": "天車",
+        "english": "Overhead Crane",
+        "filipino": "Crane",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 79,
         "itemNumber": "079",
-        "audio": "assets/audio/set108/079_Toilet-Restroom_廁所.mp3"
+        "audio": "assets/audio/communication132/079.mp3",
+        "chinese": "堆高機",
+        "english": "Forklift",
+        "filipino": "Forklift",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 80,
         "itemNumber": "080",
-        "audio": "assets/audio/set108/080_1st Floor_1樓.mp3"
+        "audio": "assets/audio/communication132/080.mp3",
+        "chinese": "棧板",
+        "english": "Pallet",
+        "filipino": "Pallet",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 81,
         "itemNumber": "081",
-        "audio": "assets/audio/set108/081_2nd Floor_2樓.mp3"
+        "audio": "assets/audio/communication132/081.mp3",
+        "chinese": "油壓板車",
+        "english": "Hand Pallet Jack",
+        "filipino": "Pallet Jack",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 82,
         "itemNumber": "082",
-        "audio": "assets/audio/set108/082_3rd Floor_3樓.mp3"
+        "audio": "assets/audio/communication132/082.mp3",
+        "chinese": "鑽床",
+        "english": "Drill Press",
+        "filipino": "Drill Press",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 83,
         "itemNumber": "083",
-        "audio": "assets/audio/set108/083_Laboratory_實驗室.mp3"
+        "audio": "assets/audio/communication132/083.mp3",
+        "chinese": "夾具",
+        "english": "Fixture",
+        "filipino": "Pang-ipit",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 84,
         "itemNumber": "084",
-        "audio": "assets/audio/set108/084_Parking Lot_停車場.mp3"
+        "audio": "assets/audio/communication132/084.mp3",
+        "chinese": "掃把",
+        "english": "Broom",
+        "filipino": "Walis",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 85,
         "itemNumber": "085",
-        "audio": "assets/audio/set108/085_Smoking Area_抽菸區.mp3"
+        "audio": "assets/audio/communication132/085.mp3",
+        "chinese": "畚斗",
+        "english": "Dustpan",
+        "filipino": "Pandakot ng dumi",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 86,
         "itemNumber": "086",
-        "audio": "assets/audio/set108/086_Be Careful_小心.mp3"
+        "audio": "assets/audio/communication132/086.mp3",
+        "chinese": "滅火器",
+        "english": "Fire extinguisher",
+        "filipino": "Pamatay-sunog",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 87,
         "itemNumber": "087",
-        "audio": "assets/audio/set108/087_Hot Surface_小心高溫.mp3"
+        "audio": "assets/audio/communication132/087.mp3",
+        "chinese": "消防栓",
+        "english": "Fire hydrant",
+        "filipino": "Hydrant ng sunog",
+        "category": 6
       },
       {
         "set": "SET_108",
         "number": 88,
         "itemNumber": "088",
-        "audio": "assets/audio/set108/088_Pinch Point_小心夾傷.mp3"
+        "audio": "assets/audio/communication132/088.mp3",
+        "chinese": "烤爐室",
+        "english": "Oven Room",
+        "filipino": "Silid ng Oven",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 89,
         "itemNumber": "089",
-        "audio": "assets/audio/set108/089_Wear Helmet_戴安全帽.mp3"
+        "audio": "assets/audio/communication132/089.mp3",
+        "chinese": "噴砂室",
+        "english": "Sandblasting Room",
+        "filipino": "Sandblasting Room",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 90,
         "itemNumber": "090",
-        "audio": "assets/audio/set108/090_Wear Gloves_戴手套.mp3"
+        "audio": "assets/audio/communication132/090.mp3",
+        "chinese": "塗裝區",
+        "english": "Painting/Coating Area",
+        "filipino": "Lugar ng Pintura",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 91,
         "itemNumber": "091",
-        "audio": "assets/audio/set108/091_Do not approach_不要靠近.mp3"
+        "audio": "assets/audio/communication132/091.mp3",
+        "chinese": "法蘭區",
+        "english": "Flange Area",
+        "filipino": "Lugar ng Flange",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 92,
         "itemNumber": "092",
-        "audio": "assets/audio/set108/092_Be Careful_注意安全.mp3"
+        "audio": "assets/audio/communication132/092.mp3",
+        "chinese": "焊接區",
+        "english": "Welding Area",
+        "filipino": "Lugar ng Welding",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 93,
         "itemNumber": "093",
-        "audio": "assets/audio/set108/093_Stop Machine_停止機器.mp3"
+        "audio": "assets/audio/communication132/093.mp3",
+        "chinese": "辦公室",
+        "english": "Office",
+        "filipino": "Opisina",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 94,
         "itemNumber": "094",
-        "audio": "assets/audio/set108/094_Danger_發生危險.mp3"
+        "audio": "assets/audio/communication132/094.mp3",
+        "chinese": "工作區",
+        "english": "Working Area",
+        "filipino": "Lugar ng Trabaho",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 95,
         "itemNumber": "095",
-        "audio": "assets/audio/set108/095_Injured_受傷.mp3"
+        "audio": "assets/audio/communication132/095.mp3",
+        "chinese": "倉庫",
+        "english": "Warehouse / Store",
+        "filipino": "Bodega",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 96,
         "itemNumber": "096",
-        "audio": "assets/audio/set108/096_Bleeding_流血.mp3"
+        "audio": "assets/audio/communication132/096.mp3",
+        "chinese": "廁所",
+        "english": "Toilet / Restroom",
+        "filipino": "Banyo",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 97,
         "itemNumber": "097",
-        "audio": "assets/audio/set108/097_Call Supervisor_找主管.mp3"
+        "audio": "assets/audio/communication132/097.mp3",
+        "chinese": "1樓",
+        "english": "1st Floor",
+        "filipino": "Unang palapag",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 98,
         "itemNumber": "098",
-        "audio": "assets/audio/set108/098_Round Pipe_圓管.mp3"
+        "audio": "assets/audio/communication132/098.mp3",
+        "chinese": "2樓",
+        "english": "2nd Floor",
+        "filipino": "Ikalawang palapag",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 99,
         "itemNumber": "099",
-        "audio": "assets/audio/set108/099_Flange_法蘭.mp3"
+        "audio": "assets/audio/communication132/099.mp3",
+        "chinese": "3樓",
+        "english": "3rd Floor",
+        "filipino": "Ikatlong palapag",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 100,
         "itemNumber": "100",
-        "audio": "assets/audio/set108/100_Stainless Steel Plate_不鏽鋼板.mp3"
+        "audio": "assets/audio/communication132/100.mp3",
+        "chinese": "實驗室",
+        "english": "Laboratory",
+        "filipino": "Laboratoryo",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 101,
         "itemNumber": "101",
-        "audio": "assets/audio/set108/101_Galvanized Steel Plate_鍍鋅鋼板.mp3"
+        "audio": "assets/audio/communication132/101.mp3",
+        "chinese": "停車場",
+        "english": "Parking Lot",
+        "filipino": "Paradahan",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 102,
         "itemNumber": "102",
-        "audio": "assets/audio/set108/102_Gate_閘門.mp3"
+        "audio": "assets/audio/communication132/102.mp3",
+        "chinese": "抽菸區",
+        "english": "Smoking Area",
+        "filipino": "Lugar para sa paninigarilyo",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 103,
         "itemNumber": "103",
-        "audio": "assets/audio/set108/103_Air Duct_風管.mp3"
+        "audio": "assets/audio/communication132/103.mp3",
+        "chinese": "電梯",
+        "english": "Elevator",
+        "filipino": "Elebeytor",
+        "category": 7
       },
       {
         "set": "SET_108",
         "number": 104,
         "itemNumber": "104",
-        "audio": "assets/audio/set108/104_Air Damper_風門.mp3"
+        "audio": "assets/audio/communication132/104.mp3",
+        "chinese": "小心",
+        "english": "Be Careful",
+        "filipino": "Mag-ingat",
+        "category": 8
       },
       {
         "set": "SET_108",
         "number": 105,
         "itemNumber": "105",
-        "audio": "assets/audio/set108/105_Venturi Valve_文氏閥.mp3"
+        "audio": "assets/audio/communication132/105.mp3",
+        "chinese": "小心高溫",
+        "english": "Beware of high temperature",
+        "filipino": "Mag-ingat sa mataas na temperatura",
+        "category": 8
       },
       {
         "set": "SET_108",
         "number": 106,
         "itemNumber": "106",
-        "audio": "assets/audio/set108/106_Bent Pipe_彎管.mp3"
+        "audio": "assets/audio/communication132/106.mp3",
+        "chinese": "小心夾傷",
+        "english": "Pinch Point",
+        "filipino": "Iwasan maipit",
+        "category": 8
       },
       {
         "set": "SET_108",
         "number": 107,
         "itemNumber": "107",
-        "audio": "assets/audio/set108/107_Tee (Pipe)_三通管.mp3"
+        "audio": "assets/audio/communication132/107.mp3",
+        "chinese": "戴安全帽",
+        "english": "Wear a safety helmet",
+        "filipino": "Magsuot ng helmet pangkaligtasan",
+        "category": 8
       },
       {
         "set": "SET_108",
         "number": 108,
         "itemNumber": "108",
-        "audio": "assets/audio/set108/108_Spiral Duct_螺旋管.mp3"
+        "audio": "assets/audio/communication132/108.mp3",
+        "chinese": "戴手套",
+        "english": "Wear Gloves",
+        "filipino": "Magsuot ng guwantes",
+        "category": 8
+      },
+      {
+        "set": "SET_108",
+        "number": 109,
+        "itemNumber": "109",
+        "audio": "assets/audio/communication132/109.mp3",
+        "chinese": "不要靠近",
+        "english": "Do not approach",
+        "filipino": "Huwag lumapit",
+        "category": 8
+      },
+      {
+        "set": "SET_108",
+        "number": 110,
+        "itemNumber": "110",
+        "audio": "assets/audio/communication132/110.mp3",
+        "chinese": "注意來車",
+        "english": "Watch for vehicles",
+        "filipino": "Mag-ingat sa sasakyan",
+        "category": 8
+      },
+      {
+        "set": "SET_108",
+        "number": 111,
+        "itemNumber": "111",
+        "audio": "assets/audio/communication132/111.mp3",
+        "chinese": "請保持通風",
+        "english": "Keep ventilation",
+        "filipino": "Panatilihin ang maayos na bentilasyon",
+        "category": 8
+      },
+      {
+        "set": "SET_108",
+        "number": 112,
+        "itemNumber": "112",
+        "audio": "assets/audio/communication132/112.mp3",
+        "chinese": "停止機器",
+        "english": "Stop Machine",
+        "filipino": "Itigil ang makina",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 113,
+        "itemNumber": "113",
+        "audio": "assets/audio/communication132/113.mp3",
+        "chinese": "發生危險",
+        "english": "Danger",
+        "filipino": "May panganib",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 114,
+        "itemNumber": "114",
+        "audio": "assets/audio/communication132/114.mp3",
+        "chinese": "受傷",
+        "english": "Injured",
+        "filipino": "Nasugatan",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 115,
+        "itemNumber": "115",
+        "audio": "assets/audio/communication132/115.mp3",
+        "chinese": "流血",
+        "english": "Bleeding",
+        "filipino": "Nagdurugo",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 116,
+        "itemNumber": "116",
+        "audio": "assets/audio/communication132/116.mp3",
+        "chinese": "快來幫忙",
+        "english": "Come help quickly",
+        "filipino": "Tulong agad",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 117,
+        "itemNumber": "117",
+        "audio": "assets/audio/communication132/117.mp3",
+        "chinese": "有人昏倒",
+        "english": "Someone fainted",
+        "filipino": "May nahimatay",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 118,
+        "itemNumber": "118",
+        "audio": "assets/audio/communication132/118.mp3",
+        "chinese": "失火了",
+        "english": "Fire! / There's a fire",
+        "filipino": "Sunog!",
+        "category": 9
+      },
+      {
+        "set": "SET_108",
+        "number": 119,
+        "itemNumber": "119",
+        "audio": "assets/audio/communication132/119.mp3",
+        "chinese": "圓管",
+        "english": "Round Pipe",
+        "filipino": "Bilog na tubo",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 120,
+        "itemNumber": "120",
+        "audio": "assets/audio/communication132/120.mp3",
+        "chinese": "法蘭",
+        "english": "Flange",
+        "filipino": "Flange",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 121,
+        "itemNumber": "121",
+        "audio": "assets/audio/communication132/121.mp3",
+        "chinese": "不鏽鋼板",
+        "english": "Stainless Steel Plate",
+        "filipino": "Platong Stainless Steel",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 122,
+        "itemNumber": "122",
+        "audio": "assets/audio/communication132/122.mp3",
+        "chinese": "鍍鋅鋼板",
+        "english": "Galvanized Steel Plate",
+        "filipino": "Gisadong Bakal",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 123,
+        "itemNumber": "123",
+        "audio": "assets/audio/communication132/123.mp3",
+        "chinese": "閘門",
+        "english": "Gate",
+        "filipino": "Gatilyo / Pintuan",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 124,
+        "itemNumber": "124",
+        "audio": "assets/audio/communication132/124.mp3",
+        "chinese": "風管",
+        "english": "Air Duct",
+        "filipino": "Tubo ng hangin",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 125,
+        "itemNumber": "125",
+        "audio": "assets/audio/communication132/125.mp3",
+        "chinese": "風門",
+        "english": "Air Damper",
+        "filipino": "Balbula ng hangin",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 126,
+        "itemNumber": "126",
+        "audio": "assets/audio/communication132/126.mp3",
+        "chinese": "文氏閥",
+        "english": "Venturi Valve",
+        "filipino": "Venturi Valve",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 127,
+        "itemNumber": "127",
+        "audio": "assets/audio/communication132/127.mp3",
+        "chinese": "彎管",
+        "english": "Bent Pipe",
+        "filipino": "Kurbado na tubo",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 128,
+        "itemNumber": "128",
+        "audio": "assets/audio/communication132/128.mp3",
+        "chinese": "三通管",
+        "english": "Tee (Pipe)",
+        "filipino": "Tatlong-daanan",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 129,
+        "itemNumber": "129",
+        "audio": "assets/audio/communication132/129.mp3",
+        "chinese": "螺旋管",
+        "english": "Spiral Duct",
+        "filipino": "Espayral na tubo",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 130,
+        "itemNumber": "130",
+        "audio": "assets/audio/communication132/130.mp3",
+        "chinese": "大小管",
+        "english": "Reducer",
+        "filipino": "Reducer",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 131,
+        "itemNumber": "131",
+        "audio": "assets/audio/communication132/131.mp3",
+        "chinese": "防火風門",
+        "english": "Fire damper",
+        "filipino": "Damper laban sa sunog",
+        "category": 10
+      },
+      {
+        "set": "SET_108",
+        "number": 132,
+        "itemNumber": "132",
+        "audio": "assets/audio/communication132/132.mp3",
+        "chinese": "逆止風門",
+        "english": "Backdraft damper",
+        "filipino": "Damper na pang-iwas balik hangin",
+        "category": 10
       }
     ],
     "SET_75": [
@@ -1102,5 +1774,6 @@
         "audio": "assets/audio/set75/075_Backdraft damper_逆止風門.mp3"
       }
     ]
-  }
+  },
+  "sourceVersion": "W601_LISTENING_132_20261130"
 }
