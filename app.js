@@ -38,7 +38,7 @@ function bilingual(zh, en) {
 function setMetadata(key) {
   return key === "SET_108"
     ? { zh: "簡單單字（舊練習集）｜132 項", en: "Simple Words (Previous Practice Set)｜132 Items" }
-    : { zh: "習慣對話（下階段）｜75 項", en: "Everyday Conversations (Next Stage)｜75 Items" };
+    : { zh: "習慣對話（下階段）｜尚未開放", en: "Everyday Conversations (Next Stage)｜Not Yet Available" };
 }
 
 function renderSetOptions() {
@@ -49,6 +49,7 @@ function renderSetOptions() {
     button.className = "set-button";
     button.type = "button";
     button.dataset.set = key;
+    button.disabled = key !== "SET_108";
     button.innerHTML = `<span>${bilingual(meta.zh, meta.en)}</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg>`;
     button.addEventListener("click", () => selectSet(key));
     setOptions.append(button);
@@ -56,6 +57,7 @@ function renderSetOptions() {
 }
 
 function selectSet(key) {
+  if (key !== "SET_108") return;
   controller.clear();
   currentSetKey = key;
   audioMessage.textContent = "";
